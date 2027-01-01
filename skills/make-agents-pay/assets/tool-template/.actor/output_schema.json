@@ -1,0 +1,12 @@
+{
+  "actorOutputSchemaVersion": 1,
+  "title": "What you get",
+  "properties": {
+    "results": {
+      "type": "string",
+      "title": "Results",
+      "description": "One row for each result.",
+      "template": "{{links.apiDefaultDatasetUrl}}/items?view=overview"
+    }
+  }
+}

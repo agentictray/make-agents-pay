@@ -1,0 +1,169 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "site": {
+        "type": "string",
+        "title": "Site",
+        "description": "The website you sent, without the page.",
+        "example": "www.amazon.com"
+      },
+      "page": {
+        "type": "string",
+        "title": "Page",
+        "description": "The page that was checked. / is the home page.",
+        "example": "/"
+      },
+      "verdict": {
+        "type": "string",
+        "title": "Verdict",
+        "description": "open: ChatGPT, Claude and Perplexity may all open it for their search. mixed: some may. closed: none may.",
+        "example": "closed"
+      },
+      "reason": {
+        "type": "string",
+        "title": "Why",
+        "description": "The verdict in one sentence.",
+        "example": "It keeps out ChatGPT, Claude and Perplexity."
+      },
+      "chatGPT": {
+        "type": "boolean",
+        "title": "ChatGPT may open it",
+        "description": "True when OpenAI's search robot, OAI-SearchBot, may open this page.",
+        "example": false
+      },
+      "claude": {
+        "type": "boolean",
+        "title": "Claude may open it",
+        "description": "True when Anthropic's search robot, Claude-SearchBot, may open this page.",
+        "example": false
+      },
+      "perplexity": {
+        "type": "boolean",
+        "title": "Perplexity may open it",
+        "description": "True when Perplexity's robot, PerplexityBot, may open this page.",
+        "example": false
+      },
+      "chatGPTLearns": {
+        "type": "boolean",
+        "title": "ChatGPT may learn from it",
+        "description": "True when GPTBot, which collects text for training, may open this page.",
+        "example": false
+      },
+      "claudeLearns": {
+        "type": "boolean",
+        "title": "Claude may learn from it",
+        "description": "True when ClaudeBot, which collects text for training, may open this page.",
+        "example": false
+      },
+      "geminiLearns": {
+        "type": "boolean",
+        "title": "Gemini may learn from it",
+        "description": "True when the site lets Google use it for Gemini (Google-Extended). It says nothing about Google Search.",
+        "example": false
+      },
+      "hasRulesForAI": {
+        "type": "boolean",
+        "title": "Has its own rules for AI",
+        "description": "True when the file names at least one of these six robots.",
+        "example": true
+      },
+      "robotsUrl": {
+        "type": "string",
+        "title": "Source",
+        "description": "The public file this comes from.",
+        "example": "https://www.amazon.com/robots.txt"
+      },
+      "readOn": {
+        "type": "string",
+        "title": "Read on",
+        "description": "The day the file was read.",
+        "example": "2027-01-01"
+      }
+    },
+    "required": [
+      "site",
+      "page",
+      "verdict",
+      "reason",
+      "chatGPT",
+      "claude",
+      "perplexity",
+      "chatGPTLearns",
+      "claudeLearns",
+      "geminiLearns",
+      "hasRulesForAI",
+      "robotsUrl",
+      "readOn"
+    ]
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": {
+        "fields": [
+          "site",
+          "page",
+          "verdict",
+          "reason",
+          "chatGPT",
+          "claude",
+          "perplexity",
+          "chatGPTLearns",
+          "claudeLearns",
+          "geminiLearns",
+          "hasRulesForAI",
+          "robotsUrl",
+          "readOn"
+        ]
+      },
+      "display": {
+        "component": "table",
+        "properties": {
+          "site": {
+            "label": "Site"
+          },
+          "page": {
+            "label": "Page"
+          },
+          "verdict": {
+            "label": "Verdict"
+          },
+          "reason": {
+            "label": "Why"
+          },
+          "chatGPT": {
+            "label": "ChatGPT may open it"
+          },
+          "claude": {
+            "label": "Claude may open it"
+          },
+          "perplexity": {
+            "label": "Perplexity may open it"
+          },
+          "chatGPTLearns": {
+            "label": "ChatGPT may learn from it"
+          },
+          "claudeLearns": {
+            "label": "Claude may learn from it"
+          },
+          "geminiLearns": {
+            "label": "Gemini may learn from it"
+          },
+          "hasRulesForAI": {
+            "label": "Has its own rules for AI"
+          },
+          "robotsUrl": {
+            "label": "Source",
+            "format": "link"
+          },
+          "readOn": {
+            "label": "Read on"
+          }
+        }
+      }
+    }
+  }
+}

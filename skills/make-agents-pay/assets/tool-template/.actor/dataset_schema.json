@@ -1,0 +1,20 @@
+{
+  "actorSpecification": 1,
+  "fields": {
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "type": "object",
+    "properties": {
+      "date": { "type": "string", "title": "Date", "description": "The day of the holiday, year first.", "example": "2027-01-01" },
+      "name": { "type": "string", "title": "Name", "description": "What the holiday is called.", "example": "New Year" },
+      "sourceUrl": { "type": "string", "title": "Source", "description": "The page this row comes from.", "example": "https://example.com/holidays" }
+    },
+    "required": ["date", "name", "sourceUrl"]
+  },
+  "views": {
+    "overview": {
+      "title": "Results",
+      "transformation": { "fields": ["date", "name", "sourceUrl"] },
+      "display": { "component": "table", "properties": { "date": { "label": "Date" }, "name": { "label": "Name" }, "sourceUrl": { "label": "Source", "format": "link" } } }
+    }
+  }
+}

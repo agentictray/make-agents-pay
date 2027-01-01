@@ -1,0 +1,51 @@
+{
+  "title": "Which sites to check",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "sites": {
+      "title": "Websites",
+      "type": "array",
+      "editor": "stringList",
+      "description": "The websites to check, 1 to 100. Write amazon.com for the home page, or a full address for one page. Example: [\"www.amazon.com\", \"www.nike.com/shoes\"].",
+      "prefill": [
+        "www.amazon.com",
+        "www.nike.com",
+        "www.tiktok.com",
+        "www.youtube.com",
+        "www.instagram.com",
+        "www.walmart.com",
+        "www.ebay.com",
+        "www.ikea.com"
+      ],
+      "items": {
+        "type": "string"
+      },
+      "minItems": 1,
+      "maxItems": 100
+    },
+    "only": {
+      "title": "Only show",
+      "type": "string",
+      "description": "Which sites to return: all, open, mixed or closed. You only pay for the ones you get. Default all. Example: closed.",
+      "enum": [
+        "all",
+        "open",
+        "mixed",
+        "closed"
+      ],
+      "default": "all"
+    },
+    "maxResults": {
+      "title": "Most results",
+      "type": "integer",
+      "description": "The most results to return, 1 to 100. This also caps what you pay. Default 100.",
+      "minimum": 1,
+      "maximum": 100,
+      "default": 100
+    }
+  },
+  "required": [
+    "sites"
+  ]
+}

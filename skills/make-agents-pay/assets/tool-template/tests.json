@@ -1,0 +1,6 @@
+{
+  "example": { "year": 2027 },
+  "nothing": { "year": 2026, "maxResults": 1 },
+  "wrong": { "year": 1850 },
+  "full": { "year": 2027, "maxResults": 1000 }
+}

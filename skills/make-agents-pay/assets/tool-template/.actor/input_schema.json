@@ -1,0 +1,24 @@
+{
+  "title": "What to look for",
+  "type": "object",
+  "schemaVersion": 1,
+  "properties": {
+    "year": {
+      "title": "Year",
+      "type": "integer",
+      "description": "The year to list. 2026 or 2027. Example: 2027.",
+      "minimum": 2026,
+      "maximum": 2027,
+      "prefill": 2027
+    },
+    "maxResults": {
+      "title": "Most results",
+      "type": "integer",
+      "description": "The most results to return, 1 to 1000. This also caps what you pay. Default 20.",
+      "minimum": 1,
+      "maximum": 1000,
+      "default": 20
+    }
+  },
+  "required": ["year"]
+}

@@ -1,0 +1,18 @@
+{
+  "actorSpecification": 1,
+  "name": "ai-door-check",
+  "title": "AI Door Check: Does a Site Let ChatGPT In?",
+  "description": "Which of ChatGPT, Claude and Perplexity may open a website, and which may learn from it. Read from the site's own robots.txt, today. Send up to 100 sites. It reads the rules, it doesn't test the site's firewall.",
+  "version": "0.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": {
+    "dataset": "./dataset_schema.json"
+  },
+  "readme": "../README.md",
+  "dockerfile": "../Dockerfile"
+}

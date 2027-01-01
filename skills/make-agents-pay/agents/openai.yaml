@@ -1,0 +1,4 @@
+interface:
+  display_name: "make-agents-pay"
+  short_description: "Build a small tool AI agents can buy"
+  default_prompt: "Use $make-agents-pay to find a small tool agents would buy in my trade, build it and get it ready for Apify."

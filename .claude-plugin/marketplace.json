@@ -1,0 +1,14 @@
+{
+  "name": "make-agents-pay",
+  "owner": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "plugins": [
+    {
+      "name": "make-agents-pay",
+      "source": "./",
+      "description": "Finds a tool agents need in your trade, builds it, gets it ready to sell on Apify, shows you where the first users are, and helps you set up Stripe, MPP or x402."
+    }
+  ]
+}

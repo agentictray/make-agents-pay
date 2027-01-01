@@ -1,0 +1,9 @@
+{
+  "name": "NAME-ME",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "engines": { "node": ">=22.15" },
+  "scripts": { "start": "node src/main.js" },
+  "dependencies": { "apify": "^4.0.0" }
+}

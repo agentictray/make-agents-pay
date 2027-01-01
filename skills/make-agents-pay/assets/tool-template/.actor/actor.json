@@ -1,0 +1,16 @@
+{
+  "actorSpecification": 1,
+  "name": "NAME-ME",
+  "title": "TITLE",
+  "description": "DESCRIPTION",
+  "version": "0.0",
+  "buildTag": "latest",
+  "minMemoryMbytes": 256,
+  "defaultMemoryMbytes": 256,
+  "maxMemoryMbytes": 512,
+  "input": "./input_schema.json",
+  "output": "./output_schema.json",
+  "storages": { "dataset": "./dataset_schema.json" },
+  "readme": "../README.md",
+  "dockerfile": "../Dockerfile"
+}

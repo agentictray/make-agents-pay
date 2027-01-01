@@ -1,0 +1,20 @@
+{
+  "name": "make-agents-pay",
+  "version": "1.0.0",
+  "description": "Finds a tool agents need in your trade, builds it, gets it ready to sell on Apify, shows you where the first users are, and helps you set up Stripe, MPP or x402. You don't write code.",
+  "author": {
+    "name": "Traiano",
+    "url": "https://github.com/agentictray"
+  },
+  "homepage": "https://github.com/agentictray/make-agents-pay",
+  "license": "MIT",
+  "keywords": [
+    "ai-agents",
+    "sell-to-agents",
+    "apify",
+    "apify-actor",
+    "pay-per-result",
+    "no-code",
+    "checkout"
+  ]
+}
